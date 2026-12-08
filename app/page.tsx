@@ -1,69 +1,210 @@
+
+"use client";
+
 import Image from "next/image";
+import Countdown from "./Countdown";
+import ShareButtons from "./ShareButtons";
+import Navbar from "./Navbar";
+import Highlights from "./Highlights";
+import Footer from "./Footer";
+import { useLanguage } from "./LanguageContext";
 
 export default function Home() {
+  const { language } = useLanguage();
+  const isAmharic = language === "am";
+
+  const destination =
+    "https://www.google.com/maps/dir/?api=1&destination=MGHM%2BR2W%2C+Debre+Birhan%2C+Ethiopia";
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+    <main>
+      <section className="hero" id="home">
+        <div className="gold-circle circle-one" />
+        <div className="gold-circle circle-two" />
+
+        <Navbar />
+
+        <div className="hero-content">
+          <div className="logo-container">
             <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+              src="/church-logo.webp"
+              alt="Church Logo"
+              width={190}
+              height={190}
+              priority
+              className="main-logo"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+          </div>
+
+          <p className="welcome">
+            {isAmharic
+              ? "በእግዚአብሔር ፈቃድና እገዛ"
+              : "By the Will and Help of God"}
+          </p>
+
+          <h1>
+            {isAmharic ? (
+              <>
+                12ኛ ዓመት
+                <br />
+                የደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን
+                <br />
+                አምደ ብርሃን ሰንበት ትምህርት ቤት
+                <br />
+                መስማት ችግር ያለባቸው ማኅበረሰብ
+                <br />
+                የምስረታ ክብረ በዓል እና
+                <br />
+                የምረቃ ሥነ ሥርዓት
+              </>
+            ) : (
+              <>
+                12th Anniversary
+                <br />
+                Debre Berhan Kidist Selassie Church
+                <br />
+                Amde Berhan Sunday School
+                <br />
+                Deaf Community
+                <br />
+                Anniversary Celebration
+                <br />
+                and Graduation Ceremony
+              </>
+            )}
+          </h1>
+
+          <div className="gold-line" />
+
+          <p className="subtitle">
+            {isAmharic ? (
+              <>
+                የመስማት ችግር ያለባቸው ማኅበረሰብ
+                <br />
+                12ኛ ዓመት የክብረ በዓል
+              </>
+            ) : (
+              <>
+                Celebrating 12 Years of the Deaf Community
+                <br />
+                A Journey of Unity, Faith, and Achievement
+              </>
+            )}
+          </p>
+
+          <p className="graduation">
+            {isAmharic
+              ? "እንዲሁም አዲስ የምልክት ቋንቋ ተማሪዎች ምረቃ"
+              : "And Graduation of New Sign Language Students"}
+          </p>
+
+          <div className="event-date">
+            <span>
+              {isAmharic ? "የበዓሉ ቀን" : "EVENT DATE"}
+            </span>
+            <strong>
+              {isAmharic
+                ? "ታኅሣሥ 11 ቀን 2019 ዓ.ም"
+                : "December 20, 2026"}
+            </strong>
+          </div>
+
+          <a href="#invitation" className="primary-button">
+            {isAmharic
+              ? "የግብዣ ዝርዝር ይመልከቱ ↓"
+              : "View Invitation Details ↓"}
           </a>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <Countdown />
+
+      <section className="invitation-section" id="invitation">
+        <div className="section-heading">
+          <span>
+            {isAmharic
+              ? "✦ በክብር እንጋብዛለን ✦"
+              : "✦ YOU ARE CORDIALLY INVITED ✦"}
+          </span>
+
+          <h2>
+            {isAmharic ? "የግብዣ መልእክት" : "Invitation Message"}
+          </h2>
+
+          <div className="gold-line" />
+        </div>
+
+        <p className="invitation-text">
+          {isAmharic
+            ? "የደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን አምደ ብርሃን ሰንበት ትምህርት ቤት የመስማት ችግር ያለባቸው ማኅበረሰብ 12ኛ ዓመት የክብረ በዓልና የአዲስ የምልክት ቋንቋ ተማሪዎች የምረቃ ሥነ ሥርዓት በዓል ላይ እንዲገኙ በአክብሮት ይጋብዛሉ።"
+            : "Debre Berhan Kidist Selassie Church, Amde Berhan Sunday School, warmly invites you to celebrate the 12th anniversary of the Deaf Community and attend the graduation ceremony of the new sign language students. Join us for this special day of faith, unity, celebration, and achievement."}
+        </p>
+      </section>
+
+      <Highlights />
+
+      <section className="location-section" id="location">
+        <span className="location-label">
+          📍 {isAmharic ? "የበዓሉ ቦታ" : "EVENT LOCATION"}
+        </span>
+
+        <h2>
+          {isAmharic
+            ? "ደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን"
+            : "Debre Berhan Kidist Selassie Church"}
+        </h2>
+
+        <p>
+          {isAmharic
+            ? "አምደ ብርሃን ሰንበት ትምህርት ቤት አዳራሽ"
+            : "Amde Berhan Sunday School Hall"}
+        </p>
+
+        <p>
+          {isAmharic
+            ? "ደብረ ብርሃን፣ ኢትዮጵያ"
+            : "Debre Berhan, Ethiopia"}
+        </p>
+
+        <div className="venue-photo">
+          <div className="venue-photo-overlay">
+            <span>
+              {isAmharic ? "የበዓላችን ቦታ" : "OUR CELEBRATION VENUE"}
+            </span>
+            <h3>Debre Berhan Kedest Selassie Church</h3>
+            <p>Amde Berhan Senbet Temhrt Bet</p>
+          </div>
+        </div>
+
+        <div className="map-container">
+          <iframe
+            src="https://www.google.com/maps?q=MGHM%2BR2W%2C+Debre+Birhan%2C+Ethiopia&output=embed"
+            width="100%"
+            height="400"
+            style={{ border: 0 }}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+            title="Debre Berhan Kidist Selassie Church Map"
+          />
+        </div>
+
+        <a
+          href={destination}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="primary-button"
+        >
+          📍{" "}
+          {isAmharic
+            ? "ከአሁኑ ቦታዬ አቅጣጫ ያግኙ"
+            : "Get Directions to the Venue"}
+        </a>
+      </section>
+
+      <ShareButtons />
+
+      <Footer />
+    </main>
   );
 }
