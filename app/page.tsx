@@ -51,7 +51,7 @@ export default function Home() {
                 <br />
                 አምደ ብርሃን ሰንበት ትምህርት ቤት
                 <br />
-                መስማት ችግር ያለባቸው ማኅበረሰብ
+                የልዩ ፍላጎት(የመሰማት የተሳናቸው)
                 <br />
                 የምስረታ ክብረ በዓል እና
                 <br />
@@ -79,7 +79,7 @@ export default function Home() {
           <p className="subtitle">
             {isAmharic ? (
               <>
-                የመስማት ችግር ያለባቸው ማኅበረሰብ
+                የልዩ ፍላጎት
                 <br />
                 12ኛ ዓመት የክብረ በዓል
               </>
@@ -136,7 +136,7 @@ export default function Home() {
 
         <p className="invitation-text">
           {isAmharic
-            ? "የደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን አምደ ብርሃን ሰንበት ትምህርት ቤት የመስማት ችግር ያለባቸው ማኅበረሰብ 12ኛ ዓመት የክብረ በዓልና የአዲስ የምልክት ቋንቋ ተማሪዎች የምረቃ ሥነ ሥርዓት በዓል ላይ እንዲገኙ በአክብሮት ይጋብዛሉ።"
+            ? "የደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን አምደ ብርሃን ሰንበት ትምህርት ቤት የልዩ ፍላጎት 12ኛ ዓመት የክብረ በዓልና የአዲስ የምልክት ቋንቋ ተማሪዎች የምረቃ ሥነ ሥርዓት በዓል ላይ እንዲገኙ በአክብሮት ይጋብዛሉ።"
             : "Debre Berhan Kidist Selassie Church, Amde Berhan Sunday School, warmly invites you to celebrate the 12th anniversary of the Deaf Community and attend the graduation ceremony of the new sign language students. Join us for this special day of faith, unity, celebration, and achievement."}
         </p>
       </section>

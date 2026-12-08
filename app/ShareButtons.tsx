@@ -10,7 +10,7 @@ export default function ShareButtons() {
   const isAmharic = language === "am";
 
   const invitationText = isAmharic
-    ? "በደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን አምደ ብርሃን ሰንበት ትምህርት ቤት የሚካሄደውን የመስማት ችግር ያለባቸው ማኅበረሰብ 12ኛ ዓመት ክብረ በዓልና የአዲስ የምልክት ቋንቋ ተማሪዎች ምረቃ በዓል በተመለከተ ይህንን ግብዣ ይመልከቱ። ታኅሣሥ 11 ቀን 2019 ዓ.ም።"
+    ? "በደብረ ብርሃን ቅድስት ሥላሴ ቤተክርስቲያን አምደ ብርሃን ሰንበት ትምህርት ቤት የሚካሄደውን የልዩ ፍላጎት 12ኛ ዓመት ክብረ በዓልና የአዲስ የምልክት ቋንቋ ተማሪዎች ምረቃ በዓል በተመለከተ ይህንን ግብዣ ይመልከቱ። ታኅሣሥ 11 ቀን 2019 ዓ.ም።"
     : "You are warmly invited to the 12th Anniversary Celebration of the Deaf Community and the Graduation Ceremony of the new sign language students at Debre Berhan Kidist Selassie Church, Amde Berhan Sunday School. Date: December 20, 2026. Please visit this invitation for more details.";
 
   const shareText = () => {

@@ -14,7 +14,7 @@ export default function Highlights() {
       icon: "🎭",
       title: isAmharic ? "ድራማ" : "Drama",
       description: isAmharic
-        ? "በመስማት ችግር ባለባቸው የሚቀርብ የድራማ ትርኢት"
+        ? "በመሰማት የተሳናቸው የሚቀርብ የድራማ ትርኢት"
         : "A drama performance presented by Deaf participants.",
     },
     {
@@ -30,7 +30,7 @@ export default function Highlights() {
       image: "/tsenatsil.webp",
       title: isAmharic ? "ውርብ" : "Wereb",
       description: isAmharic
-        ? "በመስማት ችግር ባለባቸው የሚቀርብ የውርብ ዝግጅት"
+        ? "በመሰማት የተሳናቸው የሚቀርብ የውርብ ዝግጅት"
         : "A traditional Wereb performance presented by Deaf participants.",
     },
     {
