@@ -8,6 +8,7 @@ import Navbar from "./Navbar";
 import Highlights from "./Highlights";
 import Footer from "./Footer";
 import { useLanguage } from "./LanguageContext";
+import PushReminder from "./PushReminder";
 
 export default function Home() {
   const { language } = useLanguage();
@@ -118,6 +119,9 @@ export default function Home() {
       </section>
 
       <Countdown />
+
+      <PushReminder />
+
 
       <section className="invitation-section" id="invitation">
         <div className="section-heading">
